@@ -2,6 +2,8 @@
 
 > Business Analysis case study on **synthetic data**. Godavari Finance is a fictional lender.
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Business problem
 
 Godavari Finance promises to disburse a personal loan within **72 hours** of the application. Most loans miss that promise, and customers who wait too long take a loan elsewhere. As a Business Analyst, the goal was to find **where the time goes**, **why**, and define requirement-backed changes that make loans faster without loosening credit checks.
